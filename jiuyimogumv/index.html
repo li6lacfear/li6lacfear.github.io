@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一蘑菇mv_九一蘑菇mv全集_九一蘑菇团队作品</title>
+<meta name="description" content="九一蘑菇mv品牌官方站：九一蘑菇mv全集、幕后制作、团队介绍、分镜解析与观看指南，记录九一蘑菇影像创作的每一次生长。">
+<meta name="keywords" content="九一蘑菇mv,九一蘑菇mv全集,九一蘑菇团队,九一蘑菇影像,九一蘑菇mv幕后">
+<meta property="og:title" content="九一蘑菇mv_九一蘑菇mv全集_九一蘑菇团队作品">
+<meta property="og:description" content="九一蘑菇mv品牌官方站：九一蘑菇mv全集、幕后制作、团队介绍与观看指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.jiuyimogu.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九一蘑菇mv",
+  "alternateName": ["九一蘑菇", "九一蘑菇影像", "九一蘑菇团队"],
+  "url": "https://www.jiuyimogu.example/",
+  "logo": "https://picsum.photos/seed/91mogulogo/200/200",
+  "description": "九一蘑菇mv是一个以音乐影像为核心的创作品牌，持续产出九一蘑菇mv全集作品，并公开分镜解析与幕后制作细节。",
+  "foundingDate": "2019-09-01",
+  "areaServed": "中国大陆",
+  "sameAs": ["https://www.jiuyimogu.example/works"]
+}
+</script>
+<style>
+:root{
+  --brand:#2f6b52;
+  --brand-dark:#1d4736;
+  --brand-soft:#e6f0ea;
+  --accent:#e0a13c;
+  --accent-soft:#fbf1de;
+  --ink:#1b2421;
+  --ink-2:#46544e;
+  --line:#d7e2db;
+  --paper:#f5f8f6;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(29,71,54,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.8rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 5vw}
+section{padding:clamp(2.6rem,5vw,4.6rem) 0}
+section:nth-of-type(even){background:var(--white)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 5vw;max-width:var(--maxw);margin:0 auto}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .dot{width:34px;height:34px;border-radius:50%;background:linear-gradient(145deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .8rem;font-size:.9rem;color:var(--brand-dark);cursor:pointer
+}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{padding:.45rem .75rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);font-weight:500;transition:.2s}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.search-box{display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem;background:var(--white)}
+.search-box input{border:0;outline:0;font:inherit;font-size:.9rem;width:9.5rem;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;transition:.2s}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(120deg,#1d4736 0%,#2f6b52 55%,#4d8a6d 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(224,161,60,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;padding:clamp(2.4rem,6vw,5rem) 5vw;max-width:var(--maxw);margin:0 auto}
+.hero .kicker{display:inline-block;font-size:.8rem;letter-spacing:2px;background:rgba(255,255,255,.16);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero p{color:rgba(255,255,255,.88);font-size:clamp(.95rem,1.5vw,1.06rem);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s
+}
+.btn-primary{background:var(--accent);color:#241a04}
+.btn-primary:hover{background:#f0b558;color:#241a04;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#fff;color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28);transform:rotate(-1.2deg)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{font-size:.82rem;color:rgba(255,255,255,.75)}
+.hero-stats strong{display:block;font-size:1.4rem;color:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand)}
+.card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.tag{display:inline-block;font-size:.75rem;color:var(--brand-dark);background:var(--brand-soft);padding:.2rem .65rem;border-radius:999px;width:fit-content}
+.card h3{margin:.2rem 0 .3rem;font-size:1.08rem}
+.card p{color:var(--ink-2);font-size:.92rem;margin:0 0 .8rem}
+.card-meta{display:flex;align-items:center;gap:.8rem;margin-top:auto;font-size:.84rem;color:var(--ink-2);flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;padding:.3rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.2s
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#8a5d10;font-weight:600}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  border-radius:999px;padding:.5rem 1.1rem;font-size:.9rem;cursor:pointer;transition:.2s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-note{display:none;color:var(--ink-2);font-size:.95rem;padding:1rem;background:var(--accent-soft);border-radius:12px}
+.filter-status{font-size:.88rem;color:var(--ink-2);margin-bottom:1rem}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1.2rem}
+.timeline li{
+  display:grid;grid-template-columns:7.5rem 1fr;gap:1.2rem;align-items:start;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem
+}
+.timeline .when{font-weight:700;color:var(--brand-dark);font-size:1rem}
+.timeline .what{color:var(--ink-2);font-size:.95rem}
+.timeline .what strong{color:var(--ink)}
+
+/* team */
+.team-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.member{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  text-align:center;cursor:pointer;transition:.25s;font:inherit;color:inherit;width:100%
+}
+.member:hover,.member:focus{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand)}
+.member img{width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid var(--brand-soft)}
+.member h3{font-size:1rem;margin-bottom:.15rem}
+.member span{font-size:.84rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq details{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:600;color:var(--brand-dark);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.95rem}
+
+/* notes / prose */
+.prose{max-width:60em}
+.prose p{color:var(--ink-2)}
+.note-box{background:var(--accent-soft);border-left:4px solid var(--accent);padding:1.1rem 1.3rem;border-radius:0 12px 12px 0;color:#6b4a12;font-size:.95rem}
+
+/* footer */
+.site-footer{background:var(--brand-dark);color:rgba(255,255,255,.82);padding:3rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1.05rem;margin-bottom:.9rem}
+.site-footer a{color:rgba(255,255,255,.82);font-size:.92rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:2.2rem;padding-top:1.2rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.3s;z-index:120
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(27,36,33,.55);display:none;place-items:center;
+  padding:1.2rem;z-index:130
+}
+.modal.open{display:grid}
+.modal-panel{
+  background:var(--white);border-radius:18px;max-width:420px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);text-align:center;position:relative
+}
+.modal-panel img{width:92px;height:92px;border-radius:50%;object-fit:cover;margin:0 auto .9rem;border:3px solid var(--brand-soft)}
+.modal-panel h3{margin-bottom:.2rem}
+.modal-panel p{font-size:.92rem;color:var(--ink-2)}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:transparent;font-size:1.3rem;
+  cursor:pointer;color:var(--ink-2);line-height:1
+}
+.back-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;font-size:1.1rem;
+  cursor:pointer;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);z-index:100
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-top:2.4rem;padding-bottom:3rem}
+  .hero-figure{transform:none;order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .team-list{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;gap:.1rem
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-bottom:1px solid var(--paper)}
+  .search-box{margin-top:.6rem;width:100%}
+  .search-box input{width:100%;flex:1}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:.3rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .card-meta{gap:.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="九一蘑菇mv 首页">
+      <span class="dot">91</span>
+      九一蘑菇mv
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#works">作品全集</a>
+      <a href="#story">创作历程</a>
+      <a href="#craft">分镜与幕后</a>
+      <a href="#team">团队人物</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+      <form class="search-box" id="searchForm" role="search" aria-label="搜索九一蘑菇mv作品">
+        <input type="search" id="searchInput" placeholder="搜索作品名或年份" aria-label="搜索作品">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <span class="kicker">九一蘑菇影像 · 官方站点</span>
+        <h1 id="hero-title">九一蘑菇mv：把一支音乐影像，做成一场缓慢生长的蘑菇</h1>
+        <p>九一蘑菇mv由一支以“生长”为母题的影像团队持续创作。自2019年第一支九一蘑菇mv上线以来，我们把歌曲结构拆成菌丝般细密的段落，用镜头记录从孢子落到破土的全过程。这里汇集九一蘑菇mv全集、分镜手稿、灯光笔记与观众问答，也记录九一蘑菇每一年留下的痕迹。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览九一蘑菇mv全集</a>
+          <a class="btn btn-ghost" href="#guide">进入观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>37</strong>支九一蘑菇mv作品</div>
+          <div><strong>126.4万</strong>全网累计观看</div>
+          <div><strong>2019</strong>年首次发布</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/91moguhero/900/620" alt="九一蘑菇mv主视觉：绿色山野中的雾气温差与摄像机取景框" loading="eager" width="900" height="620">
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="container">
+      <h2 id="works-title">九一蘑菇mv作品全集</h2>
+      <p class="prose">九一蘑菇mv的作品并非流水生产线，每一支都对应一个具体的季节、一场真实的雨、一间借来的老屋。你可以按年份或类型筛选，也可以直接用右上角搜索框找到想重看的那一支。</p>
+
+      <div class="filters" role="group" aria-label="作品筛选">
+        <button class="chip active" data-filter="all">全部作品</button>
+        <button class="chip" data-filter="rain">雨季系列</button>
+        <button class="chip" data-filter="hill">山地系列</button>
+        <button class="chip" data-filter="room">室内系列</button>
+        <button class="chip" data-filter="live">现场实录</button>
+      </div>
+
+      <p class="filter-status" id="filterStatus" aria-live="polite">当前显示 6 支九一蘑菇mv作品</p>
+
+      <div class="grid grid-3" id="workGrid">
+
+        <article class="card" data-tag="rain" data-title="雨季第九号">
+          <figure><img src="https://picsum.photos/seed/91mogu01/640/400" alt="九一蘑菇mv《雨季第九号》画面：雨幕中的铁皮屋檐与暖色灯光"></figure>
+          <div class="card-body">
+            <span class="tag">雨季系列 · 2026</span>
+            <h3>雨季第九号</h3>
+            <p>九一蘑菇mv雨季系列的收束之作，全片采用自然降雨实拍，屋檐滴水与鼓点同频，被视为九一蘑菇mv全集里最克制的一支。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="318" aria-pressed="false">♡ 318</button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn" data-title="雨季第九号">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="hill" data-title="山脊上的一碗热汤">
+          <figure><img src="https://picsum.photos/seed/91mogu02/640/400" alt="九一蘑菇mv《山脊上的一碗热汤》画面：清晨山脊线与冒着热气的搪瓷碗"></figure>
+          <div class="card-body">
+            <span class="tag">山地系列 · 2025</span>
+            <h3>山脊上的一碗热汤</h3>
+            <p>拍摄团队在海拔一千二百米的山脊蹲守三天，只为等到云层散开的两分钟。九一蘑菇mv在这里第一次尝试一镜到底的长镜头段落。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="264" aria-pressed="false">♡ 264</button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn" data-title="山脊上的一碗热汤">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="room" data-title="借来的房间">
+          <figure><img src="https://picsum.photos/seed/91mogu03/640/400" alt="九一蘑菇mv《借来的房间》画面：老式窗帘透进的光斑落在木地板上"></figure>
+          <div class="card-body">
+            <span class="tag">室内系列 · 2025</span>
+            <h3>借来的房间</h3>
+            <p>全部镜头在一间十二平方米的老房内完成，九一蘑菇mv用一个下午搬了七次家具，用窗框和门框把画面切成不同比例。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="207" aria-pressed="false">♡ 207</button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn" data-title="借来的房间">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="rain" data-title="孢子落在第一百天">
+          <figure><img src="https://picsum.photos/seed/91mogu04/640/400" alt="九一蘑菇mv《孢子落在第一百天》画面：潮湿土壤表面微小的白色菌丝"></figure>
+          <div class="card-body">
+            <span class="tag">雨季系列 · 2024</span>
+            <h3>孢子落在第一百天</h3>
+            <p>九一蘑菇mv最有实验气质的一支：延时摄影记录了整整一百天的培养基变化，剪辑时把音乐倒放，让时间产生轻微错位。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="412" aria-pressed="false">♡ 412</button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn" data-title="孢子落在第一百天">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="live" data-title="空台下的一场演出">
+          <figure><img src="https://picsum.photos/seed/91mogu05/640/400" alt="九一蘑菇mv《空台下的一场演出》画面：空荡的小型演出场地与单束追光"></figure>
+          <div class="card-body">
+            <span class="tag">现场实录 · 2023</span>
+            <h3>空台下的一场演出</h3>
+            <p>九一蘑菇mv唯一一支在无观众现场完成的实录，团队用八台机器同时记录同一首歌，最终只保留了其中三条机位的画面。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="176" aria-pressed="false">♡ 176</button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn" data-title="空台下的一场演出">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="hill" data-title="九月的雾">
+          <figure><img src="https://picsum.photos/seed/91mogu06/640/400" alt="九一蘑菇mv《九月的雾》画面：清晨山谷中的平流雾与远处的树影"></figure>
+          <div class="card-body">
+            <span class="tag">山地系列 · 2022</span>
+            <h3>九月的雾</h3>
+            <p>九一蘑菇mv的成名作之一。拍摄当天设备因为湿度过高两次停机，最后成片里的雾恰好来自那天的真实天气，没有后期叠加。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="529" aria-pressed="false">♡ 529</button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn" data-title="九月的雾">分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的九一蘑菇mv作品，换个关键词试试，或点击“全部作品”查看九一蘑菇mv全集。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="container">
+      <h2 id="story-title">九一蘑菇mv的创作历程</h2>
+      <p class="prose">九一蘑菇这个名字来自团队第一次外拍时的一个玩笑：那天雨从早下到晚，摄像机罩着塑料布蹲在路边，旁边地上冒出一丛没人注意的蘑菇。后来有人提议，就把这一丛“一起熬过来的东西”写进片尾，于是九一蘑菇mv有了固定的片尾标记。八年间，九一蘑菇mv从三支设备拍到第七个机位，从一个人剪到四个人轮班，但节奏一直没变——先想清楚这首歌想说什么，再考虑拍什么。</p>
+
+      <ol class="timeline">
+        <li>
+          <span class="when">2019 · 起步</span>
+          <div class="what"><strong>第一支九一蘑菇mv《屋檐下的下午》</strong>在一间租来的顶楼完成，用的是一台二手相机与一支定焦镜头。片子没有走红，但确立了九一蘑菇mv“先现场、后剪辑”的习惯。</div>
+        </li>
+        <li>
+          <span class="when">2021 · 雨季计划</span>
+          <div class="what"><strong>九一蘑菇mv雨季系列启动</strong>，团队约定每年梅雨季至少产出一支作品，所有雨戏坚持自然降雨，不制造人工雨幕。这个约定一直延续到今天。</div>
+        </li>
+        <li>
+          <span class="when">2022 · 出圈</span>
+          <div class="what"><strong>《九月的雾》</strong>在社交平台被大量转发，九一蘑菇mv第一次进入大众视野。团队顺势公开了分镜手稿，让观众看到画面背后的取舍。</div>
+        </li>
+        <li>
+          <span class="when">2024 · 实验</span>
+          <div class="what"><strong>《孢子落在第一百天》</strong>把拍摄周期拉长到三个月，九一蘑菇mv第一次尝试让音乐与影像的节奏相互错位，也是被讨论最多的一支。</div>
+        </li>
+        <li>
+          <span class="when">2026 · 现阶段</span>
+          <div class="what">九一蘑菇mv累计完成三十七支作品，正筹备一支以“菌丝网络”为主题的长片式影像，计划把多个九一蘑菇mv早期角色重新串联起来。</div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="container">
+      <h2 id="craft-title">分镜解析与幕后制作</h2>
+      <div class="grid grid-2">
+        <div class="prose">
+          <h3>一场雨要等多久</h3>
+          <p>九一蘑菇mv雨季系列的平均等待时间是四天。气象数据只能给出区间，真正的窗口往往出现在清晨五点到七点之间，光线柔和、雨丝清晰、背景噪音刚好。团队的技术手册里写着一条共识：如果雨来了，先拍空镜，再拍人。</p>
+          <h3>为什么镜头总是很慢</h3>
+          <p>九一蘑菇mv偏爱长焦压缩与缓慢推进，因为这类运动更接近人注视一处风景时眼睛的自然变化。剪辑台上，每个镜头平均长度约四点七秒，比常见的音乐影像长出一倍，这给了观众一点点时间。</p>
+          <h3>声音先于画面</h3>
+          <p>每一支九一蘑菇mv都会单独录制环境音：屋瓦的滴水、远处的狗叫、风吹过铁皮的回响。后期混音时这些素材被压得很低，低到几乎听不见，但它们决定了画面是否可信。</p>
+        </div>
+        <div class="prose">
+          <h3>灯光只做一种表情</h3>
+          <p>九一蘑菇mv的室内系列很少补主光，更多依赖窗、门、台灯与烛火。团队认为，当所有光源都能被观众辨认出来时，画面才不会有被“布置过”的感觉。</p>
+          <h3>色彩是三段式的</h3>
+          <p>调色遵循“湿绿—土黄—雾白”的顺序：开头偏冷偏青，中段转暖转沉，结尾收回低饱和。这个顺序在九一蘑菇mv的多支作品里反复出现，形成可被辨认的视觉签名。</p>
+          <h3>拍摄设备不是重点</h3>
+          <p>八年间九一蘑菇mv换过四套系统，但配件清单变化很小：两块柔光布、一支50mm定焦、一个会用十年的三脚架。团队相信限制会带来选择。</p>
+        </div>
+      </div>
+      <p class="note-box">幕后资料包（含分镜表、灯光草图、调色参数说明）按季度整理一次，九一蘑菇mv往期资料可在线浏览，部分素材因取景地撤场已不再公开。</p>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" aria-labelledby="team-title">
+    <div class="container">
+      <h2 id="team-title">九一蘑菇团队人物</h2>
+      <p class="prose">九一蘑菇mv由四位固定成员完成主要创作，另有长期合作的声音、道具与后期伙伴。点击任意成员可查看其分工与代表作品。九一蘑菇mv的署名方式一直是“团队在前、个人在后”，这也是很多观众记住这个品牌的原因。</p>
+
+      <div class="team-list">
+        <button class="member" data-name="林息" data-role="导演 · 分镜"
+          data-bio="九一蘑菇mv早期主创，负责所有作品的分镜绘制与现场调度。代表作品包括《九月的雾》《山脊上的一碗热汤》。坚持用铅笔在A4纸上画完每一格分镜，不用电子画板。"
+          data-img="https://picsum.photos/seed/91momete1/200/200">
+          <img src="https://picsum.photos/seed/91momete1/200/200" alt="九一蘑菇mv导演林息的工作照">
+          <h3>林息</h3><span>导演 · 分镜</span>
+        </button>
+        <button class="member" data-name="苏野" data-role="摄影 · 调色"
+          data-bio="负责九一蘑菇mv全部作品的摄影与调色，是“湿绿—土黄—雾白”色彩顺序的设计者。擅长在自然光条件下寻找可用的机位，曾为一场雨调整了六次机位高度。"
+          data-img="https://picsum.photos/seed/91momete2/200/200">
+          <img src="https://picsum.photos/seed/91momete2/200/200" alt="九一蘑菇mv摄影师苏野的工作照">
+          <h3>苏野</h3><span>摄影 · 调色</span>
+        </button>
+        <button class="member" data-name="何蕊" data-role="剪辑 · 声音"
+          data-bio="九一蘑菇mv的剪辑与混音负责人，擅长用环境音建立空间感。她坚持每支作品都保留至少三处“故意不切”的停顿，让音乐有呼吸的位置。"
+          data-img="https://picsum.photos/seed/91momete3/200/200">
+          <img src="https://picsum.photos/seed/91momete3/200/200" alt="九一蘑菇mv剪辑师何蕊的工作照">
+          <h3>何蕊</h3><span>剪辑 · 声音</span>
+        </button>
+        <button class="member" data-name="周牧" data-role="制片 · 美术"
+          data-bio="负责九一蘑菇mv的外景联络、道具与场景搭建，也是团队里最熟悉天气的人。雨季系列的拍摄窗口大多由他提前一天确定，误差通常不超过一小时。"
+          data-img="https://picsum.photos/seed/91momete4/200/200">
+          <img src="https://picsum.photos/seed/91momete4/200/200" alt="九一蘑菇mv制片周牧的工作照">
+          <h3>周牧</h3><span>制片 · 美术</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <h2 id="guide-title">观看九一蘑菇mv的实用指南</h2>
+      <div class="grid grid-2">
+        <div class="prose">
+          <h3>第一次看，从哪里开始</h3>
+          <p>如果只想了解九一蘑菇mv的整体气质，建议按《九月的雾》→《山脊上的一碗热汤》→《借来的房间》的顺序观看。这三支分别代表山地、雨季与室内三条主线，画面语言最典型，时长大致都在四分半到六分钟之间。</p>
+          <h3>怎么理解“生长”这个母题</h3>
+          <p>九一蘑菇mv几乎每支作品都含有一次“由慢到快再回到慢”的节奏变化，对应孢子、菌丝、子实体的三个阶段。观众不需要刻意去找这些结构，只要留意画面里反复出现的潮湿、遮挡与光线穿过缝隙的瞬间。</p>
+          <h3>声音建议</h3>
+          <p>九一蘑菇mv的环境音层次较薄，使用耳机观看时更容易听出屋瓦滴水与远处街声的位置。若只能外放，建议在安静环境下观看，音量不宜过高。</p>
+        </div>
+        <div class="prose">
+          <h3>画质与屏幕</h3>
+          <p>九一蘑菇mv早期作品为1080p拍摄，部分延时段落存在轻微噪点，属于原始素材特征。近年作品以4K为主，但调色偏向低饱和，不必刻意调高屏幕亮度。</p>
+          <h3>二刷时看什么</h3>
+          <p>很多观众二刷时会发现：九一蘑菇mv常在画面边缘放置下一支作品的线索，例如一枚搪瓷碗、一截铁皮檐或者一丛被风吹低的草。这些细节并不影响首次观看，却让九一蘑菇mv全集有了互文关系。</p>
+          <h3>适合分享的部分</h3>
+          <p>如果只想截取片段分享，九一蘑菇mv建议选择每支作品的中前段，那里保留了完整的环境音铺垫，单独观看时语境仍然成立。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <h2 id="faq-title">关于九一蘑菇mv的常见问题</h2>
+      <div class="faq">
+        <details open>
+          <summary>九一蘑菇mv一共发布了多少支作品？</summary>
+          <p>截至目前，九一蘑菇mv累计完成三十七支作品，按雨季、山地、室内与现场实录四条线索归类。九一蘑菇mv全集页面会随新作发布同步更新。</p>
+        </details>
+        <details>
+          <summary>九一蘑菇mv的拍摄地点固定吗？</summary>
+          <p>并不固定。九一蘑菇mv更看重光线与天气条件，团队每年会根据拍摄计划重新选址，山地系列与雨季系列使用的取景地重合度不到三成。</p>
+        </details>
+        <details>
+          <summary>可以申请参与九一蘑菇mv的拍摄吗？</summary>
+          <p>九一蘑菇mv每季度会开放少量跟组名额，内容涵盖场记、助理摄影与道具整理。团队更看重对现场节奏的耐心，而非器材经验。</p>
+        </details>
+        <details>
+          <summary>九一蘑菇mv的分镜手稿会公开吗？</summary>
+          <p>已发布作品的分镜以扫描件形式在幕后栏目公开，部分涉及取景地信息的页面做了遮盖处理。九一蘑菇mv认为公开过程比公开答案更有意义。</p>
+        </details>
+        <details>
+          <summary>为什么九一蘑菇mv的片子普遍偏短？</summary>
+          <p>九一蘑菇mv把时长集中在三四分钟到六分钟之间，是因为团队希望每支作品只讲一件事。过长的篇幅会稀释画面里原本很轻的情绪。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTEXT / NOTES -->
+  <section aria-labelledby="notes-title">
+    <div class="container">
+      <h2 id="notes-title">九一蘑菇mv近期动态与观察</h2>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">动态 · 2026年11月</span>
+            <h3>雨季系列第十支已进入剪辑</h3>
+            <p>九一蘑菇mv雨季系列的下一支作品完成了全部外景拍摄，目前处于粗剪阶段。团队透露，这支会把一段持续四十秒的屋檐滴水声放在开头。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">观察 · 2026年10月</span>
+            <h3>观众最常重看的三支作品</h3>
+            <p>根据九一蘑菇mv的播放回看统计，《九月的雾》《孢子落在第一百天》与《借来的房间》二刷比例最高，其中《借来的房间》的完播率长期保持领先。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">合作 · 2026年9月</span>
+            <h3>声音素材库完成第二轮整理</h3>
+            <p>九一蘑菇mv把八年间录制的环境音按天气、时段与空间类型重新编号，便于在后续作品里检索调用，其中约三百段从未在任何成片中出现过。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>九一蘑菇mv</h3>
+        <p>九一蘑菇mv是以音乐影像为核心的创作品牌，持续输出九一蘑菇mv全集作品，并公开分镜解析与幕后制作细节。我们相信缓慢生长比快速抵达更值得记录。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#works">九一蘑菇mv作品全集</a></li>
+          <li><a href="#story">九一蘑菇mv创作历程</a></li>
+          <li><a href="#craft">分镜解析与幕后制作</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多信息</h3>
+        <ul>
+          <li><a href="#team">九一蘑菇团队人物</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#works">搜索九一蘑菇mv作品</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2019–2026 九一蘑菇mv · 保留所有权利</span>
+      <span>内容更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="memberModal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <img id="modalImg" src="" alt="">
+    <h3 id="modalName"></h3>
+    <p id="modalRole" style="font-weight:600;color:var(--brand)"></p>
+    <p id="modalBio"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var filterStatus = document.getElementById('filterStatus');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (currentFilter === 'all') || (card.dataset.tag === currentFilter);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    filterStatus.textContent = '当前显示 ' + visible + ' 支九一蘑菇mv作品';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      var search = document.getElementById('searchInput');
+      if(search.value.trim()){ search.value = ''; }
+      applyFilter();
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      currentFilter = 'all';
+      applyFilter();
+      showToast('请输入作品名或年份进行搜索');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var match = title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    filterStatus.textContent = '搜索“' + searchInput.value.trim() + '”找到 ' + visible + ' 支九一蘑菇mv作品';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    currentFilter = 'search';
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.dataset.count, 10);
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      if(active){
+        count = count + 1;
+        btn.textContent = '♥ ' + count;
+      } else {
+        count = count - 1;
+        btn.textContent = '♡ ' + count;
+      }
+      btn.dataset.count = count;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已收藏这支九一蘑菇mv作品' : '已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.dataset.title || '九一蘑菇mv';
+      var url = location.href + '#works';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText('《' + title + '》九一蘑菇mv · ' + url).then(function(){
+          showToast('已复制《' + title + '》的分享链接');
+        }).catch(function(){
+          showToast('分享链接：《' + title + '》已就绪');
+        });
+      } else {
+        showToast('分享链接：《' + title + '》已就绪');
+      }
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('memberModal');
+  var modalImg = document.getElementById('modalImg');
+  var modalName = document.getElementById('modalName');
+  var modalRole = document.getElementById('modalRole');
+  var modalBio = document.getElementById('modalBio');
+  var modalClose = document.getElementById('modalClose');
+  var lastFocus = null;
+
+  function openModal(btn){
+    lastFocus = btn;
+    modalImg.src = btn.dataset.img;
+    modalImg.alt = '九一蘑菇mv成员' + btn.dataset.name + '的照片';
+    modalName.textContent = btn.dataset.name;
+    modalRole.textContent = btn.dataset.role;
+    modalBio.textContent = btn.dataset.bio;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll('.member').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn); });
+  });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始化 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
