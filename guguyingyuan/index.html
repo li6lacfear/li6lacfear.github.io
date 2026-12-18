@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>古古影院在线观看_高清影视资源站_免费电影电视剧</title>
+<meta name="description" content="古古影院在线观看提供高清电影、电视剧、动漫与纪录片资源，支持多端流畅播放，每日更新片单，让好片随时都能看到。">
+<meta name="keywords" content="古古影院在线观看,古古影院,在线观看,高清电影,免费电视剧">
+<link rel="canonical" href="https://www.guguyingyuan.example/">
+<meta property="og:title" content="古古影院在线观看_高清影视资源站_免费电影电视剧">
+<meta property="og:description" content="古古影院在线观看聚合高清影视资源，片单每日更新，多端适配，流畅播放。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2f86c1;
+  --brand-3:#12405f;
+  --accent:#f0a13a;
+  --accent-2:#e07b2a;
+  --ink:#16222e;
+  --ink-2:#3c4c5c;
+  --muted:#6b7b8a;
+  --line:#dde5ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,50,80,.10);
+  --shadow-lg:0 16px 44px rgba(20,50,80,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:rgba(240,161,58,.35)}
+.wrap{width:min(1160px,92%);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:800;letter-spacing:.2px}
+h2{font-size:clamp(1.3rem,1.05rem + 1.1vw,2rem)}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.35rem)}
+p{margin:0 0 1em}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:900;font-size:clamp(1.05rem,1rem + .4vw,1.3rem);
+  color:var(--brand-3);text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:2.15rem;height:2.15rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 4px 12px rgba(31,95,139,.35);
+}
+.logo small{display:block;font-size:.62rem;font-weight:600;color:var(--muted);letter-spacing:2px}
+.nav-toggle{
+  margin-left:auto;display:none;width:2.6rem;height:2.4rem;border:1px solid var(--line);
+  background:#fff;border-radius:10px;cursor:pointer;padding:0;place-items:center;
+}
+.nav-toggle span{display:block;width:1.15rem;height:2px;background:var(--ink);margin:3px auto;border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:.2s;text-decoration:none;
+}
+.nav-links a:hover{background:#eaf2f9;color:var(--brand-3);text-decoration:none}
+.nav-links a[aria-current="page"]{background:var(--brand);color:#fff}
+.header-search{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.header-search input{
+  width:clamp(120px,16vw,210px);padding:.5rem .75rem;border:1px solid var(--line);
+  border-radius:9px;background:#fbfdff;font:inherit;font-size:.9rem;transition:.2s;
+}
+.header-search input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,134,193,.18);outline:none}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;font:inherit;font-weight:700;
+  border:none;border-radius:10px;padding:.55rem 1.05rem;transition:.2s;font-size:.92rem;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 4px 14px rgba(31,95,139,.32)}
+.btn-primary:hover{filter:brightness(1.07);transform:translateY(-1px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-3);border:1px solid var(--line)}
+.btn-ghost:hover{background:#eef5fb;border-color:var(--brand-2)}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#0d2f47 0%,#16486b 45%,#1f5f8b 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(240,161,58,.34),transparent 42%),
+    radial-gradient(circle at 12% 85%,rgba(47,134,193,.45),transparent 48%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;padding:3.6rem 0 3.9rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,1.25rem + 2.4vw,3.05rem);margin-bottom:.5em;text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.hero h1 mark{background:none;color:var(--accent);}
+.hero-sub{font-size:clamp(.95rem,.9rem + .4vw,1.12rem);color:#d7e9f6;max-width:34rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0 1.4rem;padding:0;list-style:none}
+.hero-badges li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .75rem;border-radius:999px;font-size:.82rem;font-weight:600;color:#eaf4fb;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats div strong{display:block;font-size:1.4rem;color:#fff}
+.hero-stats div span{font-size:.8rem;color:#b9d4e6}
+.hero-art{
+  position:relative;border-radius:20px;overflow:hidden;
+  box-shadow:0 22px 50px rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.22);
+  transform:rotate(-1.2deg);
+}
+.hero-art img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-art figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;
+  background:linear-gradient(transparent,rgba(5,20,32,.9));
+  font-size:.85rem;color:#e6f1f9;
+}
+/* sections */
+section{padding:3.2rem 0}
+section:nth-child(even){background:#fff}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent-2);text-transform:uppercase;margin-bottom:.35rem;
+}
+.sec-head p{color:var(--muted);margin-bottom:0}
+.grid{display:grid;gap:1.25rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd5e8}
+.card h3{color:var(--brand-3)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.icon-badge{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:#e9f3fa;color:var(--brand);font-size:1.15rem;margin-bottom:.7rem;font-weight:800;
+}
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;padding:0;list-style:none}
+.chip{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font:inherit;font-size:.88rem;font-weight:700;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-3)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+.movie-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(4,1fr)}
+.movie{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.movie:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.movie figure{margin:0;position:relative;overflow:hidden;background:#dfe9f1}
+.movie img{width:100%;aspect-ratio:2/3;object-fit:cover;transition:transform .5s}
+.movie:hover img{transform:scale(1.06)}
+.movie .tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(18,64,95,.88);color:#fff;
+  font-size:.7rem;font-weight:700;padding:.18rem .55rem;border-radius:6px;letter-spacing:.5px;
+}
+.movie-body{padding:.9rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.movie-body h3{font-size:1rem;margin:0;color:var(--ink)}
+.movie-meta{font-size:.78rem;color:var(--muted)}
+.movie-body p{font-size:.86rem;color:var(--ink-2);margin:0;flex:1}
+.movie-actions{display:flex;gap:.5rem;margin-top:.7rem;align-items:center}
+.mini-btn{
+  flex:1;cursor:pointer;font:inherit;font-size:.82rem;font-weight:700;border-radius:8px;
+  border:1px solid var(--line);background:#f8fbfe;color:var(--brand-3);padding:.4rem .5rem;transition:.2s;
+}
+.mini-btn:hover{background:#e9f3fa;border-color:var(--brand-2)}
+.mini-btn.is-on{background:var(--accent);border-color:var(--accent);color:#3a2405}
+.like-btn.is-on{background:#ffe9d6;border-color:var(--accent-2);color:#a3540f}
+.no-result{display:none;padding:1.6rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fbfdff}
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1.1rem;grid-template-columns:repeat(4,1fr);list-style:none;padding:0;margin:0}
+.steps li{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.1rem 1.1rem;box-shadow:var(--shadow);counter-increment:s;transition:.25s;
+}
+.steps li:hover{transform:translateY(-4px);border-color:var(--brand-2)}
+.steps li::before{
+  content:"0" counter(s);position:absolute;top:-.85rem;left:1.1rem;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;
+  font-weight:900;font-size:.85rem;padding:.2rem .6rem;border-radius:8px;
+}
+.steps li h3{font-size:1rem;margin:.5rem 0 .4rem;color:var(--brand-3)}
+.steps li p{font-size:.9rem;color:var(--ink-2);margin:0}
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:.9rem;transition:.25s;box-shadow:var(--shadow);
+}
+.news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:#bcd5e8}
+.news-item img{width:100%;height:100%;min-height:98px;object-fit:cover;border-radius:10px}
+.news-item h3{font-size:1.02rem;margin:0 0 .3rem;color:var(--brand-3)}
+.news-item .date{font-size:.78rem;color:var(--accent-2);font-weight:700;letter-spacing:.5px}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:.3rem 0 0}
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:.25s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 8px 22px rgba(20,50,80,.10)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;color:var(--brand-3);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;font-weight:700;color:var(--accent-2);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{font-size:.93rem;color:var(--ink-2);margin:0 0 1rem}
+/* cta band */
+.band{
+  background:linear-gradient(120deg,var(--brand-3),var(--brand) 55%,var(--brand-2));
+  color:#fff;border-radius:20px;padding:2.6rem;display:grid;grid-template-columns:1.4fr .6fr;
+  gap:1.6rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.band h2{color:#fff;margin-bottom:.4rem}
+.band p{color:#d7e9f6;margin-bottom:0}
+.band .btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#2c1a02}
+/* footer */
+.site-footer{background:#0e2637;color:#c3d8e7;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.site-footer a{color:#c3d8e7;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer p{font-size:.9rem;color:#a9c3d5}
+.foot-bottom{
+  margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fb0c6;
+}
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#123047;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;font-weight:600;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:200;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,26,38,.62);display:grid;place-items:center;padding:1rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:210;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:16px;max-width:36rem;width:100%;padding:1.7rem;box-shadow:var(--shadow-lg);
+  transform:translateY(12px);transition:.25s;max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:none}
+.modal h3{margin-bottom:.6rem;color:var(--brand-3)}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{
+  margin-top:.6rem;width:100%;justify-content:center;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;
+  font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:.3s;z-index:150;display:grid;place-items:center;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{filter:brightness(1.1)}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;padding:2.8rem 0}
+  .hero-art{transform:none;max-width:640px}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .movie-grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr;text-align:left}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid;order:3}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;
+    box-shadow:0 14px 26px rgba(20,50,80,.14);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;width:100%}
+  .header-search{margin-left:0;order:2}
+  .header-search input{width:clamp(110px,38vw,190px)}
+  .site-header{position:sticky}
+  .nav-bar{flex-wrap:wrap}
+  .g-3,.g-2{grid-template-columns:1fr}
+  .movie-grid{grid-template-columns:repeat(2,1fr)}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{height:180px}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero-stats{gap:1.1rem}
+  .band{padding:1.8rem}
+}
+@media (max-width:480px){
+  .movie-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .logo small{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="古古影院在线观看首页">
+      <span class="logo-mark" aria-hidden="true">古</span>
+      <span>古古影院在线观看<small>GUYA CINEMA</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#library">热播片单</a></li>
+        <li><a href="#play">观看方式</a></li>
+        <li><a href="#journal">影视观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-search">
+      <input type="search" id="globalSearch" placeholder="搜索片名或类型" aria-label="搜索片名或类型">
+      <button class="btn btn-ghost" type="button" id="searchBtn">搜索</button>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">古古影院在线观看，把<mark>好片</mark>装进你的碎片时间</h1>
+        <p class="hero-sub">古古影院在线观看聚合院线新片、经典老片、连载剧集与高分纪录片，片单每日更新，最高 4K 画质，电脑、手机、平板、电视端同步记录观看进度，打开即看，无需复杂操作。</p>
+        <ul class="hero-badges">
+          <li>4K 超清画质</li>
+          <li>多端进度同步</li>
+          <li>每日片单更新</li>
+          <li>无广告式沉浸播放</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">浏览今日片单</a>
+          <a class="btn btn-ghost" href="#play">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3.8 万+</strong><span>在线影视条目</span></div>
+          <div><strong>26 个</strong><span>影视分类频道</span></div>
+          <div><strong>720 小时</strong><span>每周片单更新时长</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" width="1200" height="750" alt="古古影院在线观看的影院银幕与观众席场景" loading="eager">
+        <figcaption>古古影院在线观看 · 深夜场特别专题上线，精选四十部影史经典。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Platform</span>
+        <h2 id="features-title">古古影院在线观看为什么让人看得下去</h2>
+        <p>一个影视网站能否留住人，靠的不是堆砌条目，而是清晰、稳定、体贴的观看体验。以下四个方向，是古古影院在线观看持续打磨的重点。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">画</div>
+          <h3>清晰度与加载速度兼顾</h3>
+          <p>古古影院在线观看提供从流畅到 4K 的多档清晰度切换，播放器会根据网络状况自动匹配码率。弱网环境下优先保证不卡顿，宽带充足时再逐步提升画质，避免中途反复缓冲打断剧情。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">辑</div>
+          <h3>片单编辑而非杂乱罗列</h3>
+          <p>进入古古影院在线观看的分类页，你会看到按主题编排的专题片单：深夜场、周末合家欢、影史经典、高燃动作序列等。编辑选片思路清晰，省去无休止的滑动筛选，直接进入内容本身。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">同</div>
+          <h3>跨设备无缝续播</h3>
+          <p>在地铁上用手机看了一半的歌剧电影，回到家打开电视继续播放，古古影院在线观看会自动定位到你离开的那一秒，并记住字幕偏好与播放倍速设置，让观看过程保持完整连贯。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">荐</div>
+          <h3>基于观看习惯的推荐</h3>
+          <p>推荐算法会参考你在古古影院在线观看的完播率、收藏与点赞行为，而不是简单按全站热度排序。通勤短时段尽量推送单集时长友好的内容，周末长时段则优先推荐完整电影与纪录片专题。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">览</div>
+          <h3>信息完整，减少踩坑</h3>
+          <p>每部影片都附有年份、地区、类型、时长、主创阵容与剧情梗概，古古影院在线观看坚持提供足够信息，帮助你在三十秒内判断一部片子是否值得花两小时。片单信息不夸大，也不玩标题党。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">护</div>
+          <h3>页面清爽，护眼设计</h3>
+          <p>古古影院在线观看采用低饱和度的深蓝主色与柔和中性灰，长时间浏览不易视觉疲劳。播放器支持夜间模式与自动降低亮度，深夜追剧时减少强光刺激，让观看更舒适。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Today's Picks</span>
+        <h2 id="library-title">古古影院在线观看今日热播片单</h2>
+        <p>12 月 3 日更新，按类型筛选你感兴趣的内容。点击“想看”记录你的个人片单，点击“喜欢”表达你的态度，你的选择会即时影响后续推荐。</p>
+      </div>
+
+      <ul class="filters" id="filterBar" role="tablist" aria-label="按类型筛选片单">
+        <li><button class="chip is-active" type="button" data-filter="all" role="tab" aria-selected="true">全部</button></li>
+        <li><button class="chip" type="button" data-filter="movie" role="tab" aria-selected="false">电影</button></li>
+        <li><button class="chip" type="button" data-filter="series" role="tab" aria-selected="false">剧集</button></li>
+        <li><button class="chip" type="button" data-filter="doc" role="tab" aria-selected="false">纪录片</button></li>
+        <li><button class="chip" type="button" data-filter="anime" role="tab" aria-selected="false">动漫</button></li>
+      </ul>
+      <p class="filter-note" id="filterNote">当前显示全部 8 部精选内容。</p>
+
+      <div class="movie-grid" id="movieGrid">
+
+        <article class="movie" data-type="movie" data-title="长夜将尽 剧情电影">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" width="600" height="900" alt="电影《长夜将尽》中雨夜街道的追光镜头" loading="lazy">
+            <span class="tag">电影</span>
+          </figure>
+          <div class="movie-body">
+            <h3>长夜将尽</h3>
+            <div class="movie-meta">剧情 · 2025 · 128 分钟 · 4K</div>
+            <p>一位夜班司机在连续三个雨夜里，重新认识了自己与家人之间的关系。节奏克制，情绪层层递进。</p>
+            <div class="movie-actions">
+              <button class="mini-btn like-btn" type="button" data-like="长夜将尽">喜欢 218</button>
+              <button class="mini-btn fav-btn" type="button" data-fav="长夜将尽">想看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-type="series" data-title="云港纪事 都市剧集">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80" width="600" height="900" alt="《云港纪事》剧集中港口夕阳下的城市天际线" loading="lazy">
+            <span class="tag">剧集</span>
+          </figure>
+          <div class="movie-body">
+            <h3>云港纪事</h3>
+            <div class="movie-meta">都市 · 2026 · 32 集 · 更新至第 18 集</div>
+            <p>围绕一座海港城市的旧区改造，讲述三代人的职业抉择。案件线索与社会议题交织，适合连续追看。</p>
+            <div class="movie-actions">
+              <button class="mini-btn like-btn" type="button" data-like="云港纪事">喜欢 342</button>
+              <button class="mini-btn fav-btn" type="button" data-fav="云港纪事">想看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-type="doc" data-title="盐湖之上 自然纪录片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=600&q=80" width="600" height="900" alt="自然纪录片《盐湖之上》中的高原盐湖倒影" loading="lazy">
+            <span class="tag">纪录片</span>
+          </figure>
+          <div class="movie-body">
+            <h3>盐湖之上</h3>
+            <div class="movie-meta">自然 · 2025 · 6 集 · 4K HDR</div>
+            <p>摄制组历时十四个月记录高原盐湖的四季，从候鸟迁徙到盐农劳作，画面开阔，解说沉稳有力。</p>
+            <div class="movie-actions">
+              <button class="mini-btn like-btn" type="button" data-like="盐湖之上">喜欢 156</button>
+              <button class="mini-btn fav-btn" type="button" data-fav="盐湖之上">想看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-type="anime" data-title="墨色山海 国风动漫">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=600&q=80" width="600" height="900" alt="国风动漫《墨色山海》中星夜下的山水剪影" loading="lazy">
+            <span class="tag">动漫</span>
+          </figure>
+          <div class="movie-body">
+            <h3>墨色山海</h3>
+            <div class="movie-meta">国风 · 2026 · 24 集 · 每周五更新</div>
+            <p>以水墨笔触重构上古神话，少年画师在行走山海中寻找失落的章节，美术风格辨识度极高。</p>
+            <div class="movie-actions">
+              <button class="mini-btn like-btn" type="button" data-like="墨色山海">喜欢 407</button>
+              <button class="mini-btn fav-btn" type="button" data-fav="墨色山海">想看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-type="movie" data-title="第七号站台 悬疑犯罪片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1508898578281-774ac4893c0c?auto=format&fit=crop&w=600&q=80" width="600" height="900" alt="悬疑片《第七号站台》中烟雾弥漫的列车站台" loading="lazy">
+            <span class="tag">电影</span>
+          </figure>
+          <div class="movie-body">
+            <h3>第七号站台</h3>
+            <div class="movie-meta">悬疑 · 2025 · 116 分钟 · 蓝光</div>
+            <p>一列停在废弃站台的末班车，七位互不相识的乘客。真相在对话中一点点浮出水面，结局留有余味。</p>
+            <div class="movie-actions">
+              <button class="mini-btn like-btn" type="button" data-like="第七号站台">喜欢 289</button>
+              <button class="mini-btn fav-btn" type="button" data-fav="第七号站台">想看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-type="series" data-title="面包房里的夏天 治愈剧集">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" width="600" height="900" alt="治愈剧集《面包房里的夏天》中刚出炉的面包特写" loading="lazy">
+            <span class="tag">剧集</span>
+          </figure>
+          <div class="movie-body">
+            <h3>面包房里的夏天</h3>
+            <div class="movie-meta">治愈 · 2026 · 16 集 · 已完结</div>
+            <p>小镇面包房的主人一边经营店铺，一边与街坊邻里解决生活小事。单集三十分钟，适合下班后放松心情。</p>
+            <div class="movie-actions">
+              <button class="mini-btn like-btn" type="button" data-like="面包房里的夏天">喜欢 231</button>
+              <button class="mini-btn fav-btn" type="button" data-fav="面包房里的夏天">想看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-type="doc" data-title="手艺人的工具箱 人文纪录片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=600&q=80" width="600" height="900" alt="人文纪录片《手艺人的工具箱》中的木工工具与工作台" loading="lazy">
+            <span class="tag">纪录片</span>
+          </figure>
+          <div class="movie-body">
+            <h3>手艺人的工具箱</h3>
+            <div class="movie-meta">人文 · 2025 · 8 集 · 高清</div>
+            <p>走访十二位从事传统手工的行当从业者，记录他们的日常、工具与困惑，安静而富有力量。</p>
+            <div class="movie-actions">
+              <button class="mini-btn like-btn" type="button" data-like="手艺人的工具箱">喜欢 118</button>
+              <button class="mini-btn fav-btn" type="button" data-fav="手艺人的工具箱">想看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-type="anime" data-title="风铃邮局 青春动漫">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=600&q=80" width="600" height="900" alt="青春动漫《风铃邮局》中窗前悬挂的风铃与信纸" loading="lazy">
+            <span class="tag">动漫</span>
+          </figure>
+          <div class="movie-body">
+            <h3>风铃邮局</h3>
+            <div class="movie-meta">青春 · 2026 · 12 集 · 已上线</div>
+            <p>一座只在夏天营业的邮局，负责把写不出的信送到对的人手里。每集一个短故事，温暖不腻。</p>
+            <div class="movie-actions">
+              <button class="mini-btn like-btn" type="button" data-like="风铃邮局">喜欢 264</button>
+              <button class="mini-btn fav-btn" type="button" data-fav="风铃邮局">想看</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的内容，试试更短的关键词，或切换到“全部”分类继续浏览。</p>
+    </div>
+  </section>
+
+  <!-- PLAY -->
+  <section id="play" aria-labelledby="play-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">How It Works</span>
+        <h2 id="play-title">四步完成一次顺畅的古古影院在线观看</h2>
+        <p>从搜索到播放，整个流程在三十秒内完成。古古影院在线观看把交互层级压到最浅，让操作本身不成为负担。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>检索目标内容</h3>
+          <p>在顶部搜索框输入片名、演员或类型关键词，古古影院在线观看会实时给出匹配结果，并提示相近片名，减少错别字导致的空结果。</p>
+        </li>
+        <li>
+          <h3>浏览信息与版本</h3>
+          <p>进入详情页查看年份、地区、时长与清晰度选项，判断哪一版适合当前的网络条件与观看设备。</p>
+        </li>
+        <li>
+          <h3>选择播放线路</h3>
+          <p>古古影院在线观看为同一内容准备多条播放线路，当某条线路出现卡顿，可直接切换至备用线路，进度自动保留。</p>
+        </li>
+        <li>
+          <h3>记录与继续观看</h3>
+          <p>观看结束后可一键加入“想看”，下次进入首页便能在继续观看区找到，古古影院在线观看会记住你的位置。</p>
+        </li>
+      </ol>
+
+      <div class="grid g-3" style="margin-top:2rem">
+        <article class="card">
+          <h3>手机端观看建议</h3>
+          <p>在移动网络下建议手动锁定 720P，既能保证清晰度，也能减少流量消耗。横屏观看时古古影院在线观看会自动进入全屏，并支持手势调节音量与亮度。</p>
+        </article>
+        <article class="card">
+          <h3>电视与投屏</h3>
+          <p>同一局域网内可通过投屏功能把古古影院在线观看的播放画面推送到电视，遥控器方向键即可控制进度，适合客厅场景与家庭共看。</p>
+        </article>
+        <article class="card">
+          <h3>字幕与音轨</h3>
+          <p>支持双语字幕切换与字幕大小调节，外语片可选择原声或配音音轨，选择的偏好会被保存，下次观看同类型内容自动沿用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Journal</span>
+        <h2 id="journal-title">影视观察：关于古古影院在线观看的内容笔记</h2>
+        <p>片单之外的行业观察与观看方法，帮助你在海量内容里做出更省心的选择。以下文章按时间由近及远排列。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=420&q=80" width="420" height="280" alt="影视观察文章中关于影院放映设备升级的现场照片" loading="lazy">
+          <div>
+            <span class="date">2026-12-03</span>
+            <h3>12 月古古影院在线观看片单更新逻辑</h3>
+            <p>本月片单采用“一大一小”的编排方式：每周固定上线一部时长超过两小时的重点影片，再搭配两到三部单集时长在三十分钟以内的轻量内容，方便通勤路上快速看完。古古影院在线观看认为，片单的节奏感比数量更能影响观感。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=420&q=80" width="420" height="280" alt="关于观看设备与画质选择的文章配图" loading="lazy">
+          <div>
+            <span class="date">2026-11-26</span>
+            <h3>清晰度不是越高越好：说说码率与观感的平衡</h3>
+            <p>对多数观众而言，1080P 配合稳定的码率，实际观感往往优于波动剧烈的 4K 流。古古影院在线观看在新版播放器中加入了“稳定优先”模式，会自动在高清与流畅之间做平滑过渡，减少画质突然下降带来的出戏感。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=420&q=80" width="420" height="280" alt="关于连续剧追看习惯与剧集编排的配图" loading="lazy">
+          <div>
+            <span class="date">2026-11-18</span>
+            <h3>连载剧集怎么编排更新，观众才不会弃剧</h3>
+            <p>古古影院在线观看在整理剧集频道时发现，更新间隔超过三天，观众的追看意愿会明显下降。因此平台在剧集页增加了“合集连续播放”入口，完播一集后自动准备下一集，降低等待过程中的流失。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=420&q=80" width="420" height="280" alt="关于纪录片选片与专题策划的文章配图" loading="lazy">
+          <div>
+            <span class="date">2026-11-09</span>
+            <h3>纪录片专题的策划思路：从主题出发而非热度出发</h3>
+            <p>与商业热度榜不同，古古影院在线观看的纪录片专题更强调主题完整性，比如自然类专题会同时收纳三到四部不同地域的作品，让观众在一次浏览中获得对照体验，而不是零散地看完一部就结束。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">古古影院在线观看常见问题</h2>
+        <p>关于播放、画质、片单与账号的常见疑问，先看这里能解决大部分问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>古古影院在线观看需要注册账号才能观看吗？</summary>
+          <p>基础观看功能无需注册即可使用。若希望跨设备同步观看进度、保存个人片单与收藏，则建议创建账号，数据会随账号一并保存，更换设备也能继续追看。</p>
+        </details>
+        <details>
+          <summary>播放时出现卡顿，应该怎么处理？</summary>
+          <p>可以先在播放器内切换播放线路，或把清晰度手动下调一档。若使用移动网络，建议关闭后台正在占用带宽的应用。古古影院在线观看为同一内容准备多条线路，切换后播放进度会自动保留。</p>
+        </details>
+        <details>
+          <summary>片单多久更新一次？</summary>
+          <p>热播片单每日更新，专题片单按周调整。新增内容通常在下架之前会提前在详情页标注提示，方便你安排观看时间，避免正在追看的内容突然消失。</p>
+        </details>
+        <details>
+          <summary>支持哪些设备观看？</summary>
+          <p>手机、平板、电脑均可直接通过浏览器访问，客厅场景下可使用投屏功能在电视上播放。古古影院在线观看的页面采用响应式布局，不同屏幕宽度下都能保持可读性与可操作性的平衡。</p>
+        </details>
+        <details>
+          <summary>个人信息与观看记录如何保管？</summary>
+          <p>平台仅保存必要的账号信息与观看偏好，用于进度同步与内容推荐。你可以随时在设置中清空观看记录与收藏列表，操作后不会保留历史数据。</p>
+        </details>
+      </div>
+
+      <div class="band" style="margin-top:2.4rem">
+        <div>
+          <h2>今晚就在古古影院在线观看</h2>
+          <p>挑一部没看过的小众佳作，或者重看一部熟悉的老片。片单已经更新，剩下的事情交给你。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <a class="btn btn-primary" href="#library">查看今日片单</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>古古影院在线观看</h3>
+        <p>一个持续更新的在线影视观看入口，涵盖电影、剧集、纪录片与动漫。我们相信，好的内容值得被更简单地找到，也值得被更舒服地看完。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#library">热播片单</a></li>
+          <li><a href="#play">观看方式</a></li>
+          <li><a href="#journal">影视观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容频道</h3>
+        <ul>
+          <li><a href="#library">院线电影频道</a></li>
+          <li><a href="#library">连载剧集频道</a></li>
+          <li><a href="#library">纪录片频道</a></li>
+          <li><a href="#library">国风动漫频道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#play">播放器使用说明</a></li>
+          <li><a href="#journal">片单更新说明</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 古古影院在线观看 · 高清影视资源与片单服务</span>
+      <span>页面内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal">
+    <h3 id="modalTitle">关于本页的说明</h3>
+    <p id="modalText">本页面为影视内容聚合与片单展示页面，所有片单信息、更新节奏与播放方式均围绕古古影院在线观看的日常使用场景编排，帮助你更快找到想看的内容。</p>
+    <button class="btn btn-primary modal-close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var movieGrid = document.getElementById('movieGrid');
+  var filterNote = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  var movies = Array.prototype.slice.call(movieGrid.querySelectorAll('.movie'));
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    movies.forEach(function(m){
+      var typeOk = (currentFilter === 'all') || (m.dataset.type === currentFilter);
+      var q = currentQuery.trim().toLowerCase();
+      var textOk = !q || m.dataset.title.toLowerCase().indexOf(q) > -1 || m.textContent.toLowerCase().indexOf(q) > -1;
+      var show = typeOk && textOk;
+      m.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+    var label = {'all':'全部','movie':'电影','series':'剧集','doc':'纪录片','anime':'动漫'}[currentFilter];
+    var qText = currentQuery.trim() ? '，关键词“' + currentQuery.trim() + '”' : '';
+    filterNote.textContent = '当前显示' + label + '分类' + qText + '共 ' + shown + ' 部精选内容。';
+  }
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    filterBar.querySelectorAll('.chip').forEach(function(c){
+      c.classList.remove('is-active');
+      c.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('is-active');
+    btn.setAttribute('aria-selected','true');
+    currentFilter = btn.dataset.filter;
+    applyFilter();
+  });
+
+  /* 搜索（页头 + 筛选联动） */
+  var globalSearch = document.getElementById('globalSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = globalSearch.value || '';
+    if(currentQuery.trim()){
+      currentFilter = 'all';
+      filterBar.querySelectorAll('.chip').forEach(function(c){
+        c.classList.remove('is-active');
+        c.setAttribute('aria-selected','false');
+      });
+      var allChip = filterBar.querySelector('[data-filter="all"]');
+      if(allChip){ allChip.classList.add('is-active'); allChip.setAttribute('aria-selected','true'); }
+      applyFilter();
+      var lib = document.getElementById('library');
+      lib.scrollIntoView({behavior:'smooth', block:'start'});
+      showToast('已按“' + currentQuery.trim() + '”筛选片单');
+    } else {
+      applyFilter();
+      showToast('请输入片名或类型关键词');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  globalSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  globalSearch.addEventListener('input', function(){
+    if(globalSearch.value.trim().length === 0){
+      currentQuery = '';
+      applyFilter();
+    }
+  });
+
+  /* 点赞 / 想看 */
+  movieGrid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var on = likeBtn.classList.toggle('is-on');
+      var num = parseInt(likeBtn.textContent.replace(/\D/g,''),10) || 0;
+      num = on ? num + 1 : num - 1;
+      likeBtn.textContent = (on ? '已喜欢 ' : '喜欢 ') + num;
+      showToast(on ? '已为《' + likeBtn.dataset.like + '》点赞' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var favOn = favBtn.classList.toggle('is-on');
+      favBtn.textContent = favOn ? '已加入想看' : '想看';
+      showToast(favOn ? '已把《' + favBtn.dataset.fav + '》加入想看片单' : '已从想看片单移除');
+    }
+  });
+
+  /* 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = location.href.split('#')[0];
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      showToast('页面链接已复制，快去分享给朋友');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，快去分享给朋友');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalText').textContent = text;
+    modalMask.hidden = false;
+    requestAnimationFrame(function(){ modalMask.classList.add('show'); });
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    setTimeout(function(){ modalMask.hidden = true; }, 250);
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var sections = ['top','features','library','play','journal','faq'];
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navAnchors.forEach(function(a){
+          if(a.getAttribute('href') === '#' + en.target.id){
+            a.setAttribute('aria-current','page');
+          } else {
+            a.removeAttribute('aria-current');
+          }
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) io.observe(el);
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "古古影院在线观看",
+  "url": "https://www.guguyingyuan.example/",
+  "description": "古古影院在线观看提供高清电影、电视剧、动漫与纪录片资源，支持多端流畅播放，每日更新片单。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "古古影院在线观看",
+    "url": "https://www.guguyingyuan.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.guguyingyuan.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
