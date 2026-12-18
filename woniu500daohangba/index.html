@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜗牛500导航_精选网址导航_上网导航与资源入口</title>
+<meta name="description" content="蜗牛500导航是精选中文网址导航站，收录常用搜索、资讯、工具、影视、学习等优质入口，支持分类筛选与移动端访问，轻松直达所需网站。">
+<meta name="keywords" content="蜗牛500导航,网址导航,上网导航,网址大全,精选导航,资源入口">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.woniu500.example/">
+<meta property="og:title" content="蜗牛500导航_精选网址导航_上网导航与资源入口">
+<meta property="og:description" content="蜗牛500导航精选收录常用网络入口，分类清晰、访问稳定，电脑与手机均可快速直达常用网站。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4e6f'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='%23ffd166' font-family='sans-serif'%3E蜗%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1d4e6f;
+  --brand-2:#2c7fa0;
+  --accent:#f2a541;
+  --accent-2:#ffe6bf;
+  --ink:#1f2a33;
+  --ink-2:#4a5a66;
+  --line:#dbe4ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --shadow:0 6px 20px rgba(29,78,111,.10);
+  --radius:14px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none;transition:color .2s ease}
+a:hover,a:focus{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--brand)}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--brand-2));z-index:60;transition:width .1s linear}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:var(--accent);display:grid;place-items:center;font-size:1.1rem;font-weight:900;
+  box-shadow:var(--shadow)}
+.logo small{display:block;font-size:.68rem;font-weight:600;color:var(--ink-2);letter-spacing:.12em}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{display:block;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;font-weight:600;color:var(--ink-2)}
+.nav a:hover,.nav a:focus{background:var(--accent-2);color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(242,165,65,.28),transparent 60%),
+    radial-gradient(700px 400px at 5% 110%,rgba(44,127,160,.30),transparent 62%),
+    linear-gradient(160deg,#16394f,#1d4e6f 55%,#276c8c);
+  color:#fff;padding:clamp(2.6rem,7vw,4.6rem) 0 clamp(2.2rem,5vw,3.4rem);
+}
+.hero h1{color:#fff}
+.hero p{color:#dbeaf2;max-width:60ch;font-size:clamp(1rem,1.8vw,1.12rem)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.5rem}
+.tag{
+  display:inline-block;padding:.28rem .75rem;border-radius:999px;font-size:.82rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#eaf6fb}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .2s ease}
+.btn-primary{background:var(--accent);color:#2a1a00;box-shadow:0 8px 22px rgba(242,165,65,.35)}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);color:#2a1a00;box-shadow:0 12px 26px rgba(242,165,65,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus{background:#fff;color:var(--brand)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:18px;
+  padding:1.3rem;backdrop-filter:blur(6px)}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:.9rem;letter-spacing:.05em}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.hero-card li{display:flex;align-items:center;gap:.6rem;font-size:.92rem;color:#e6f2f7}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:68ch;margin-bottom:1.8rem}
+.section-head p{margin-bottom:0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--accent)}
+.stat span{font-size:.8rem;color:#d9ebf3}
+
+/* 导航卡片筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;max-width:380px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.94rem;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(44,127,160,.14)}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.65}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s ease}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card-top{display:flex;align-items:center;gap:.65rem}
+.card-ico{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;font-size:1.1rem;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--accent-2),#e8f3f8);color:var(--brand)}
+.card h3{margin:0;font-size:1rem}
+.card p{font-size:.86rem;margin:0;color:var(--ink-2);line-height:1.65}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--brand-2);margin-top:auto;padding-top:.4rem}
+.card-meta .go{font-weight:700;color:var(--brand)}
+.empty{padding:2rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:var(--card)}
+
+/* 图文介绍区 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .6s ease}
+.figure:hover img{transform:scale(1.04)}
+.figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.65rem .9rem;background:#fff;border-top:1px solid var(--line)}
+
+/* 亮点网格 */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.feature{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:box-shadow .2s,transform .2s}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature .num{font-size:.78rem;font-weight:900;color:var(--accent);letter-spacing:.1em}
+.feature h3{margin:.35rem 0 .4rem}
+.feature p{font-size:.9rem;margin:0}
+
+/* 资讯列表 */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  display:flex;flex-direction:column;gap:.5rem}
+.news-item time{font-size:.78rem;color:var(--brand-2);font-weight:700}
+.news-item h3{font-size:1.02rem;margin:0}
+.news-item p{font-size:.88rem;margin:0}
+.news-item .more{align-self:flex-start;font-size:.85rem;font-weight:700}
+.news-actions{display:flex;gap:.5rem;align-items:center;margin-top:.2rem}
+.like-btn,.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-2);font-weight:700;transition:all .18s ease}
+.like-btn:hover,.copy-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.liked{background:var(--accent-2);border-color:var(--accent);color:#7a4a00}
+.like-btn.liked .heart{color:#e14b4b}
+
+/* 时间轴 */
+.timeline{display:grid;gap:1rem;margin-top:1.4rem}
+.tl-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1rem;background:var(--card);
+  border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:1rem 1.2rem}
+.tl-item b{color:var(--brand);font-size:.95rem}
+.tl-item p{margin:0;font-size:.9rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;margin-top:1.4rem}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:border-color .2s}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:.7rem 0 0;font-size:.9rem}
+
+/* 底部 */
+.site-footer{background:#14334a;color:#c6dce8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.05em}
+.site-footer p{color:#a9c4d4;font-size:.88rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c6dce8;font-size:.88rem}
+.site-footer a:hover,.site-footer a:focus{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#93b0c2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:55;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s ease,transform .25s ease,background .2s ease}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:var(--brand-2)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:70;
+  background:#0f2d3f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;box-shadow:var(--shadow)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .tl-item{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+  .card p{font-size:.82rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">蜗</span>
+      <span>蜗牛500导航<small>WONIU500 NAV</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#channels">导航分类</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#features">使用优势</a></li>
+        <li><a href="#news">站点资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#ffd58a">精选入口 · 一站直达</span>
+        <h1>蜗牛500导航：把常用网站收进一个更清爽的入口</h1>
+        <p>蜗牛500导航是一款面向中文用户的上网导航与网址大全工具，精选搜索、资讯、工具、学习、影音、生活服务等高频入口，按使用场景重新归类与整理，让每天重复的“找网址”动作变得简单直接。打开即用，无需注册，电脑与手机同屏体验一致。</p>
+        <div class="hero-tags">
+          <span class="tag">分类清晰</span>
+          <span class="tag">打开即用</span>
+          <span class="tag">移动优先</span>
+          <span class="tag">人工校验</span>
+          <span class="tag">收纳有序</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#channels">浏览导航分类</a>
+          <a class="btn btn-ghost" href="#about">了解平台介绍</a>
+        </div>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><b>500+</b><span>精选入口</span></div>
+          <div class="stat" role="listitem"><b>12</b><span>常用分类</span></div>
+          <div class="stat" role="listitem"><b>28</b><span>每天巡检</span></div>
+          <div class="stat" role="listitem"><b>0</b><span>强制注册</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日推荐入口">
+        <h3>今日精选入口</h3>
+        <ul>
+          <li><span class="dot" aria-hidden="true"></span>综合搜索与问答入口，快速定位问题</li>
+          <li><span class="dot" aria-hidden="true"></span>效率工具合集，一站完成文件与截图处理</li>
+          <li><span class="dot" aria-hidden="true"></span>资讯与行业观察频道，跟进每日热点</li>
+          <li><span class="dot" aria-hidden="true"></span>学习与知识库入口，适合长期收藏</li>
+          <li><span class="dot" aria-hidden="true"></span>生活服务与本地信息，日常所需随手可达</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 导航分类 -->
+  <section id="channels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Navigation</span>
+        <h2>蜗牛500导航的十二个常用分类</h2>
+        <p>把日常上网路径拆成清晰场景，减少在标签页之间反复横跳。输入关键词即可实时筛选，也可以直接点击分类标签快速定位。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="siteSearch" placeholder="搜索导航名称或用途，例如：工具、影视、学习" aria-label="搜索导航入口">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="导航分类筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="search">搜索</button>
+          <button class="chip" data-cat="news">资讯</button>
+          <button class="chip" data-cat="tool">工具</button>
+          <button class="chip" data-cat="study">学习</button>
+          <button class="chip" data-cat="life">生活</button>
+          <button class="chip" data-cat="media">影音</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="search" data-key="综合搜索 问答 百科">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">🔎</span><h3>综合搜索</h3></div>
+          <p>聚合常用搜索与问答入口，适合快速查词、找资料与求证信息。</p>
+          <div class="card-meta"><span>搜索</span><span class="go">直达 →</span></div>
+        </article>
+        <article class="card" data-cat="news" data-key="资讯 热点 行业观察">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">📰</span><h3>资讯热点</h3></div>
+          <p>每日新闻榜单与行业观察专栏，通勤时间也能快速掌握要点。</p>
+          <div class="card-meta"><span>资讯</span><span class="go">直达 →</span></div>
+        </article>
+        <article class="card" data-cat="tool" data-key="效率工具 在线转换 截图">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">🧰</span><h3>效率工具</h3></div>
+          <p>在线文档处理、格式转换、图片压缩等小工具，免安装即用。</p>
+          <div class="card-meta"><span>工具</span><span class="go">直达 →</span></div>
+        </article>
+        <article class="card" data-cat="study" data-key="学习 知识库 课程">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">📚</span><h3>学习知识库</h3></div>
+          <p>公开课、电子图书与专业资料入口，适合长期收藏反复查阅。</p>
+          <div class="card-meta"><span>学习</span><span class="go">直达 →</span></div>
+        </article>
+        <article class="card" data-cat="life" data-key="生活服务 天气 出行">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">🏙️</span><h3>生活服务</h3></div>
+          <p>天气查询、出行路线、本地便民信息，日常事务一次找齐。</p>
+          <div class="card-meta"><span>生活</span><span class="go">直达 →</span></div>
+        </article>
+        <article class="card" data-cat="media" data-key="影音 视频 音乐">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">🎬</span><h3>影音娱乐</h3></div>
+          <p>视频、音乐与音频内容入口，按热度与口碑双重整理。</p>
+          <div class="card-meta"><span>影音</span><span class="go">直达 →</span></div>
+        </article>
+        <article class="card" data-cat="tool" data-key="开发 代码 文档">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">💻</span><h3>开发者站</h3></div>
+          <p>技术文档、代码托管与调试工具，写代码时的常用落脚点。</p>
+          <div class="card-meta"><span>工具</span><span class="go">直达 →</span></div>
+        </article>
+        <article class="card" data-cat="search" data-key="地图 位置 导航">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">🗺️</span><h3>地图与位置</h3></div>
+          <p>地点查询、公交地铁规划与周边搜索，出行前先看一眼。</p>
+          <div class="card-meta"><span>搜索</span><span class="go">直达 →</span></div>
+        </article>
+        <article class="card" data-cat="news" data-key="科技 数码 评测">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">📱</span><h3>科技数码</h3></div>
+          <p>新品资讯与实测评测栏目，帮助判断参数表之外的真实体验。</p>
+          <div class="card-meta"><span>资讯</span><span class="go">直达 →</span></div>
+        </article>
+        <article class="card" data-cat="life" data-key="购物 优惠 比价">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">🛒</span><h3>购物比价</h3></div>
+          <p>优惠券、比价与口碑榜单入口，下单前多花一分钟做对比。</p>
+          <div class="card-meta"><span>生活</span><span class="go">直达 →</span></div>
+        </article>
+        <article class="card" data-cat="study" data-key="外语 翻译 词典">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">🔤</span><h3>语言翻译</h3></div>
+          <p>词典、翻译与口语练习入口，阅读外文资料时随手可用。</p>
+          <div class="card-meta"><span>学习</span><span class="go">直达 →</span></div>
+        </article>
+        <article class="card" data-cat="media" data-key="体育 赛事 比分">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">⚽</span><h3>体育赛事</h3></div>
+          <p>赛程、比分与赛事集锦入口，重要比赛不错过关键节点。</p>
+          <div class="card-meta"><span>影音</span><span class="go">直达 →</span></div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有匹配的导航入口，试试“工具”“学习”或“影音”等更短的关键词。</div>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2>为什么做成“蜗牛500导航”</h2>
+        <p>名字里的“蜗牛”代表慢一点、稳一点：一个入口要经得起反复点击，而不是只在某一天看起来热闹。我们把整理当成日常功课，用持续的人工校验换取长期的可用性。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>以场景为骨架，而不是以列表为骨架</h3>
+          <p>很多网址大全把链接堆成一整页，看起来齐全，用起来费劲。蜗牛500导航按“我现在要做什么”来组织入口：查资料、赶通勤、找工具、学新东西、放松一下，每一类都能在三秒内定位到对应卡片。</p>
+          <h3>人工校验与长期维护</h3>
+          <p>我们每天固定巡检访问状态与跳转路径，发现失效或异常跳转就下线并记录。一个入口是否保留，看的是它是否真的被用得着，而不是它的名气有多大。</p>
+          <h3>不打扰的使用体验</h3>
+          <p>没有强制登录，没有弹窗诱导，搜索框在本地完成筛选。页面优先适配小屏，手机上单手可以完成“搜索—定位—打开”的完整动作。</p>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=70" alt="笔记本电脑屏幕上显示整理好的蜗牛500导航入口列表" loading="lazy" width="1200" height="750">
+          <figcaption>电脑端以卡片网格呈现导航入口，分类与说明一眼可见。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用优势 -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Advantages</span>
+        <h2>使用蜗牛500导航的六个理由</h2>
+        <p>导航站的价值不在于条目多，而在于把“下一次去哪里”这个决定变得轻松。下面这些细节来自长期使用者的反馈，也构成了我们的迭代方向。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <span class="num">01</span>
+          <h3>分类清晰，三段直达</h3>
+          <p>搜索框、分类标签、卡片网格构成三层定位，常用入口最多三次点击即可打开，不再依赖书签栏的“考古”。</p>
+        </article>
+        <article class="feature">
+          <span class="num">02</span>
+          <h3>移动端优先设计</h3>
+          <p>响应式栅格与弹性图片配合，手机窄屏自动切换为双列卡片，菜单折叠为抽屉式导航，触控区域保留足够间距。</p>
+        </article>
+        <article class="feature">
+          <span class="num">03</span>
+          <h3>本地实时筛选</h3>
+          <p>在搜索框输入关键词，卡片即时过滤，无需等待接口返回；分类标签与搜索可以叠加使用，缩小范围更快。</p>
+        </article>
+        <article class="feature">
+          <span class="num">04</span>
+          <h3>每天一次状态巡检</h3>
+          <p>系统在早间批量检测入口可达性，异常项进入复核队列，由编辑确认后决定修复或下线，避免长期挂着打不开的链接。</p>
+        </article>
+        <article class="feature">
+          <span class="num">05</span>
+          <h3>说明文字说人话</h3>
+          <p>每个入口都配一句用途说明，告诉你在什么情况下会用到它，而不是只挂一个名字和图标。</p>
+        </article>
+        <article class="feature">
+          <span class="num">06</span>
+          <h3>轻量、干净、可读</h3>
+          <p>页面体积控制在小尺寸范围内，首屏结构简单，图片懒加载；配色以深青蓝为主色，长时间阅读眼睛不累。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2>站点资讯与使用笔记</h2>
+        <p>记录蜗牛500导航近期的整理进度、入口调整与使用技巧。点一下点赞或复制链接，把有用的内容留下来。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>「效率工具」分类完成新一轮去重整理</h3>
+          <p>重复功能的入口合并为优先项，保留下来的条目按“文档、图片、格式、协作”四组重新排序，找工具时不用再翻长列表。本次共下线 9 个长期不可达条目。</p>
+          <div class="news-actions">
+            <button class="like-btn" data-count="12"><span class="heart">❤</span> 赞 <b>12</b></button>
+            <button class="copy-btn" data-title="效率工具分类整理">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>移动端加载速度优化：首屏结构再精简</h3>
+          <p>我们把首屏的装饰元素减到最少，卡片说明保留两行以内，图片统一懒加载。在常见手机网络下，从点开链接到可以点击第一张卡片的时间进一步缩短。</p>
+          <div class="news-actions">
+            <button class="like-btn" data-count="9"><span class="heart">❤</span> 赞 <b>9</b></button>
+            <button class="copy-btn" data-title="移动端加载优化">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>关于导航入口收录标准的三条说明</h3>
+          <p>第一，访问稳定且路径清晰；第二，内容有明确用途，能被一句话说明；第三，不诱导安装、不强制注册。符合三点的入口才会进入“精选”，其余归入“更多”栏目。</p>
+          <div class="news-actions">
+            <button class="like-btn" data-count="15"><span class="heart">❤</span> 赞 <b>15</b></button>
+            <button class="copy-btn" data-title="入口收录标准">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>「学习知识库」新增公开课与题库入口</h3>
+          <p>面向备考与自学人群补充了课程、电子书和题库三条路径，并在卡片上标注适合的学习阶段，减少点进去才发现不匹配的情况。</p>
+          <div class="news-actions">
+            <button class="like-btn" data-count="7"><span class="heart">❤</span> 赞 <b>7</b></button>
+            <button class="copy-btn" data-title="学习知识库更新">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 迭代记录 -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Roadmap</span>
+        <h2>蜗牛500导航的整理节奏</h2>
+        <p>导航站的好坏不靠一次改版，而在于持续的小步迭代。下面是近一年的主要节点记录。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item"><b>2026 年 3 月</b><p>重写前端结构，改用栅格与弹性布局，移动端菜单改为可折叠形式，页面不再依赖固定像素宽度。</p></div>
+        <div class="tl-item"><b>2026 年 6 月</b><p>上线本地关键词筛选，搜索框输入即过滤，分类标签可与关键词叠加；新增无结果提示，避免空白页面。</p></div>
+        <div class="tl-item"><b>2026 年 9 月</b><p>每日巡检进入常态，建立“待复核—已修复—已下线”三态记录，编辑每天处理一次异常队列。</p></div>
+        <div class="tl-item"><b>2026 年 11 月</b><p>补充影音与体育赛事分类，卡片增加用途说明；页面加入对比度优化与焦点可见样式，键盘操作同样顺滑。</p></div>
+        <div class="tl-item"><b>2026 年 12 月</b><p>完成首屏性能与图片懒加载优化，资讯栏目支持点赞与链接复制，为后续入口说明的持续更新打底。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于蜗牛500导航的常见问题</h2>
+        <p>点击问题即可展开答案。如果你关心的问题不在这里，可以先把页面收藏，后续我们会在资讯栏目补充。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>蜗牛500导航需要注册账号吗？</summary>
+          <p>不需要。打开页面即可浏览与筛选全部入口，筛选逻辑在浏览器本地完成，不收集你的搜索关键词。</p>
+        </details>
+        <details>
+          <summary>导航入口失效了怎么办？</summary>
+          <p>我们的巡检会定期发现失效链接并进入复核队列。你也可以在资讯栏目对应文章下留言，编辑会在确认后调整或下线该入口。</p>
+        </details>
+        <details>
+          <summary>手机和电脑上的内容一样吗？</summary>
+          <p>内容一致，布局不同。手机端采用双列卡片与折叠菜单，电脑端为多列网格；两者都保留了搜索框与分类标签。</p>
+        </details>
+        <details>
+          <summary>为什么有些入口只保留了简短说明？</summary>
+          <p>说明的作用是提示使用场景，一至两句话即可。过长会拖慢扫描速度，反而让卡片难以在几秒内被读懂。</p>
+        </details>
+        <details>
+          <summary>如何把喜欢的入口记下来？</summary>
+          <p>可以使用浏览器书签，或在资讯栏目点击“复制链接”，把当前地址保存到自己的笔记里。页面本身不设收藏夹，减少账号负担。</p>
+        </details>
+        <details>
+          <summary>导航站的更新频率是怎样的？</summary>
+          <p>巡检每天一次，分类整理每周一次，资讯栏目按需更新。重大调整会以文章形式说明原因，方便使用者了解变化。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>蜗牛500导航</h4>
+        <p>精选中文网址导航与上网入口，按场景整理，持续人工校验，让每次点击都落在确定的地方。页面轻量、移动优先、不强制注册。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#channels">导航分类</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#features">使用优势</a></li>
+          <li><a href="#news">站点资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门分类</h4>
+        <ul>
+          <li><a href="#channels">综合搜索</a></li>
+          <li><a href="#channels">效率工具</a></li>
+          <li><a href="#channels">学习知识库</a></li>
+          <li><a href="#channels">影音娱乐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>支持关键词实时筛选</li>
+          <li>分类标签可叠加搜索</li>
+          <li>手机端菜单可折叠</li>
+          <li>页面支持键盘操作</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蜗牛500导航 · 精选网址导航与上网入口</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.woniu500.example/#website",
+      "url": "https://www.woniu500.example/",
+      "name": "蜗牛500导航",
+      "description": "蜗牛500导航是精选中文网址导航站，收录搜索、资讯、工具、学习、影音、生活等常用入口，支持分类筛选与移动端访问。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://www.woniu500.example/#brand",
+      "name": "蜗牛500导航",
+      "alternateName": "蜗牛500",
+      "slogan": "把常用网站收进一个更清爽的入口",
+      "url": "https://www.woniu500.example/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "蜗牛500导航需要注册账号吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不需要。打开页面即可浏览与筛选全部入口，筛选逻辑在浏览器本地完成。"}
+        },
+        {
+          "@type": "Question",
+          "name": "导航入口失效了怎么办？",
+          "acceptedAnswer": {"@type": "Answer", "text": "系统定期巡检并进入复核队列，编辑确认后修复或下线该入口。"}
+        },
+        {
+          "@type": "Question",
+          "name": "手机和电脑上的内容一样吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "内容一致，布局不同，手机端为双列卡片与折叠菜单，电脑端为多列网格。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('siteSearch');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var emptyState=document.getElementById('emptyState');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=currentCat==='all'||card.dataset.cat===currentCat;
+      var text=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var keyOk=q===''||text.indexOf(q)>-1;
+      var visible=catOk&&keyOk;
+      card.style.display=visible?'':'none';
+      if(visible)shown++;
+    });
+    emptyState.hidden=shown!==0;
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('b');
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.dataset.count,10);
+      num.textContent=liked?base+1:base;
+      showToast(liked?'已点赞，感谢反馈':'已取消点赞');
+    });
+  });
+
+  /* 复制链接 */
+  function showToast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(showToast._timer);
+    showToast._timer=setTimeout(function(){t.classList.remove('show');},1800);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url='https://www.woniu500.example/#news';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* 回到顶部 + 进度条 */
+  var toTop=document.getElementById('toTop');
+  var progress=document.getElementById('progress');
+  var ticking=false;
+  function onScroll(){
+    var scrollY=window.scrollY||document.documentElement.scrollTop;
+    var docH=document.documentElement.scrollHeight-window.innerHeight;
+    progress.style.width=(docH>0?(scrollY/docH)*100:0)+'%';
+    if(scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){
+    if(!ticking){window.requestAnimationFrame(onScroll);ticking=true;}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 当前导航高亮 */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
